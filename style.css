@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Подсказка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Время принимать решение!</h1>
+
+    <button id="drawBtn">Лови свою подсказку!</button>
+
+    <div id="result" class="hidden">
+      <img id="cardImage" src="" alt="Подсказка">
+      <p id="cardText"></p>
+      <span class="signature">Подсказка от Тамары</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
